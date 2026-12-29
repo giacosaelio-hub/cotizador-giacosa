@@ -1392,7 +1392,7 @@ export default function Carrito({
                     )}
 
                     <div style={{ marginTop: "18px", fontSize: "12px", color: "#6b7280", lineHeight: 1.5 }}>
-                      Cotización válida por 48 hs. Sujeta a disponibilidad de stock.
+                      Cotización válida por 24 hs. Sujeta a disponibilidad de stock.
                     </div>
                   </div>
 
