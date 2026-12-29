@@ -1,14 +1,14 @@
 {
-  "dolar": 1430,
+  "dolar": 1630,
   "chapas_perfiladas": {
-    "sinusoidal_galv_24": 132.54,
-    "sinusoidal_galv_27": 113.36,
-    "sinusoidal_cincalum_24": 133.42,
-    "sinusoidal_cincalum_27": 112.64,
-    "sinusoidal_prepintada_24": 200.22,
-    "trapezoidal_cincalum_24": 133.42,
-    "trapezoidal_cincalum_27": 113.36,
-    "trapezoidal_prepintada_24": 200.22
+    "sinusoidal_galv_24": 139.16,
+    "sinusoidal_galv_27": 118.55,
+    "sinusoidal_cincalum_24": 144.46,
+    "sinusoidal_cincalum_27": 124.34,
+    "sinusoidal_prepintada_24": 209.8,
+    "trapezoidal_cincalum_24": 143.11,
+    "trapezoidal_cincalum_27": 123.27,
+    "trapezoidal_prepintada_24": 215.03
   },
   "bobinas": {
     "22": 8,
@@ -23,7 +23,7 @@
       "ancho": 1,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 17.54
+      "precio": 19.83
     },
     {
       "id": "bob-22-122",
@@ -31,7 +31,7 @@
       "ancho": 1.22,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 21.41
+      "precio": 23.75
     },
     {
       "id": "bob-25-041",
@@ -39,7 +39,7 @@
       "ancho": 0.41,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 3.55
+      "precio": 5.38
     },
     {
       "id": "bob-25-061",
@@ -47,7 +47,7 @@
       "ancho": 0.61,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 5.23
+      "precio": 7.62
     },
     {
       "id": "bob-25-081",
@@ -55,7 +55,7 @@
       "ancho": 0.81,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 7.09
+      "precio": 10.67
     },
     {
       "id": "bob-25-122-galv",
@@ -63,7 +63,7 @@
       "ancho": 1.22,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 10.04
+      "precio": 14.18
     },
     {
       "id": "bob-25-122-blanco",
@@ -71,7 +71,7 @@
       "ancho": 1.22,
       "tipo": "Prepintada",
       "color": "Blanco",
-      "precio": 16.94
+      "precio": 24.51
     },
     {
       "id": "bob-25-122-negro",
@@ -79,7 +79,7 @@
       "ancho": 1.22,
       "tipo": "Prepintada",
       "color": "Negro",
-      "precio": 16.94
+      "precio": 24.51
     },
     {
       "id": "bob-27-041",
@@ -87,7 +87,7 @@
       "ancho": 0.41,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 3.25
+      "precio": 4.8
     },
     {
       "id": "bob-27-061",
@@ -95,7 +95,7 @@
       "ancho": 0.61,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 4.81
+      "precio": 6.42
     },
     {
       "id": "bob-27-081",
@@ -103,7 +103,7 @@
       "ancho": 0.81,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 6.45
+      "precio": 9.26
     },
     {
       "id": "bob-27-122",
@@ -111,49 +111,49 @@
       "ancho": 1.22,
       "tipo": "Galvanizada",
       "color": null,
-      "precio": 8.58
+      "precio": 11.99
     }
   ],
   "chapas_estandar": {
     "estampada": {
-      "N18_1x2": 45.88,
-      "N18_1.22x2.44": 63.93,
-      "N20_1x2": 31.44,
-      "N20_1.22x2.44": 43.86
+      "N18_1x2": 53.02,
+      "N18_1.22x2.44": 73.89,
+      "N20_1x2": 36.33,
+      "N20_1.22x2.44": 50.69
     },
     "lisa_negra": {
-      "N14_1x2": 58.12,
-      "N14_1.22x2.44": 84.19,
-      "N16_1x2": 46.09,
-      "N16_1.22x2.44": 66.73,
-      "N18_1x2": 36.69,
-      "N18_1.22x2.44": 53.14,
-      "N20_1x2": 25.55,
-      "N20_1.22x2.44": 37.01,
-      "N22_1x2": 21.1,
-      "N22_1.22x2.44": 30.57,
-      "N27_1x2": 12.49,
-      "N24_1x2": 17.01,
-      "N24_1.22x2.44": 24.67
+      "N14_1x2": 69.61,
+      "N14_1.22x2.44": 98.22,
+      "N16_1x2": 54.55,
+      "N16_1.22x2.44": 78.89,
+      "N18_1x2": 42.86,
+      "N18_1.22x2.44": 62.58,
+      "N20_1x2": 30.53,
+      "N20_1.22x2.44": 44.18,
+      "N22_1x2": 24.71,
+      "N22_1.22x2.44": 35.45,
+      "N27_1x2": 14.95,
+      "N24_1x2": 20.36,
+      "N24_1.22x2.44": 29.52
     },
     "lisa_galv": {
-      "N14_1x2": 75.75,
-      "N14_1.22x2.44": 87.65,
-      "N16_1x2": 51.13,
-      "N16_1.22x2.44": 73.98,
-      "N18_1x2": 35.54,
-      "N18_1.22x2.44": 51.44,
-      "N20_1x2": 29.47,
-      "N20_1.22x2.44": 42.68,
-      "N22_1x2": 25.94,
-      "N22_1.22x2.44": 37.56,
-      "N24_1.22x2.44": 26.06,
-      "N27_1.22x2.44": 22.91,
-      "N30_1x2": 14.27
+      "N14_1x2": 72.12,
+      "N14_1.22x2.44": 104.64,
+      "N16_1x2": 58.61,
+      "N16_1.22x2.44": 85.18,
+      "N18_1x2": 48.68,
+      "N18_1.22x2.44": 71.12,
+      "N20_1x2": 36.42,
+      "N20_1.22x2.44": 51.66,
+      "N22_1x2": 28.61,
+      "N22_1.22x2.44": 41.77,
+      "N24_1.22x2.44": 29.91,
+      "N27_1.22x2.44": 26.13,
+      "N30_1x2": 14.42
     },
     "lisa_prepintada": {
-      "N25_1.22x2.44": 41.79,
-      "N27_1.22x2.44": 41.79
+      "N25_1.22x2.44": 43.54,
+      "N27_1.22x2.44": 42.28
     }
   },
   "formas_pago": [
@@ -236,7 +236,7 @@
         {
           "key": "9",
           "label": "9 cuotas",
-          "porcentaje": 0,
+          "porcentaje": 6,
           "activo": true
         },
         {
@@ -248,7 +248,7 @@
         {
           "key": "12",
           "label": "12 cuotas",
-          "porcentaje": 10,
+          "porcentaje": 9,
           "activo": true
         },
         {
@@ -326,13 +326,13 @@
         {
           "key": "12",
           "label": "12 cuotas",
-          "porcentaje": 0,
+          "porcentaje": 3,
           "activo": true
         },
         {
           "key": "18",
           "label": "18 cuotas",
-          "porcentaje": 10,
+          "porcentaje": 12,
           "activo": true
         }
       ]
@@ -380,13 +380,13 @@
         {
           "key": "3",
           "label": "3 cuotas",
-          "porcentaje": -10,
+          "porcentaje": 0,
           "activo": true
         },
         {
           "key": "6",
           "label": "6 cuotas",
-          "porcentaje": 0,
+          "porcentaje": 5,
           "activo": true
         }
       ]
@@ -476,7 +476,7 @@
         {
           "key": "9",
           "label": "9 cuotas",
-          "porcentaje": 5,
+          "porcentaje": 10,
           "activo": true
         },
         {
@@ -500,7 +500,7 @@
         {
           "key": "6",
           "label": "6 cuotas",
-          "porcentaje": 10,
+          "porcentaje": 6,
           "activo": true
         }
       ]
@@ -532,10 +532,10 @@
   ],
   "perfil_c": {
     "comun": {
-      "80x1.6": 63.67,
+      "80x1.6": 59.76,
       "100x1.6": 67.64,
       "120x1.6": 79.88,
-      "80x2.0": 75.28,
+      "80x2.0": 62.8,
       "100x2.0": 71.28,
       "120x2.0": 84.85,
       "140x2.0": 103.19,
@@ -602,13 +602,13 @@
       "20": 51.93
     },
     "torsionado": {
-      "4.2": 2.40,
       "6": 5.01,
       "8": 8.77,
-      "10": 13.60,
+      "10": 13.6,
       "12": 18.58,
       "16": 32.19,
-      "20": 50.07
+      "20": 50.07,
+      "4.2": 2.4
     }
   }
 }
